@@ -1,8 +1,8 @@
 {
   "revoked": [],
   "keys": {},
-  "sha256": "60a5c618837daeb71dbd67050a46d5f5940069ea4419a55f9aaef2fe86cc1cac",
-  "version": "1.4",
+  "sha256": "2ad59999b496c37454d80e63e60d4d705f778a8ebabcdff5d78887dd9abb2df6",
+  "version": "1.5",
   "url": "https://github.com/AbdSarabi/NEMS-Update/releases/latest/download/NEMS.exe",
-  "notes": "New History page: pick any day Sat to Thu or from the calendar|Delete file button|Save for one sector only|Rename sectors"
+  "notes": ""
 }
