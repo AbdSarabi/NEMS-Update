@@ -1,8 +1,8 @@
 {
   "revoked": [],
   "keys": {},
-  "sha256": "2ad59999b496c37454d80e63e60d4d705f778a8ebabcdff5d78887dd9abb2df6",
-  "version": "1.5",
+  "sha256": "082b94c45a0830d4b04a9d5529b5ec2bdd742621e0329a29f967f952c0627d87",
+  "version": "1.5.1",
   "url": "https://github.com/AbdSarabi/NEMS-Update/releases/latest/download/NEMS.exe",
   "notes": ""
 }
