@@ -1,8 +1,8 @@
 {
   "revoked": [],
   "keys": {},
-  "sha256": "faacd4b9c0c34ecfa58b580bbe8ac7cc77caccb2129ecba6982f5f4be22e824b",
-  "version": "1.5.2",
-  "url": "No more Ookla screenshots| no site_plan.json",
-  "notes": ""
+  "sha256": "23762547079ea88384636cff91ff1492dff16f555e1cf7a7654d6c5bca74291f",
+  "version": "1.5.3",
+  "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.5.3/NEMS.exe",
+  "notes": "test update"
 }
