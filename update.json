@@ -5,5 +5,17 @@
   "build": 202612150117,
   "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.2-b202612150117/NEMS.exe",
   "sha256": "b4c8ff615677dbbda84de72c0d167f8e085c0e6b884cd26a251361913f485e17",
-  "notes": "final"
+  "notes": "final",
+  "users": {
+    "abdalkarim": {
+      "version": "1.4",
+      "build": 202612160038,
+      "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.4-b202612160038/NEMS.exe",
+      "sha256": "1b429c9bcac80fc827fad71b6f98200d33e6f8e91feac58982a4cab3dab3351e",
+      "notes": [
+        "Added Mob Map under Zip MOB, it shows mob map sectors and RSRP, no need to wait",
+        "Deleted files go to Desktop\\SITE_deleted so you can retriece any logs u deleted"
+      ]
+    }
+  }
 }
