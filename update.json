@@ -1,11 +1,6 @@
 {
   "revoked": [],
   "keys": {},
-  "version": "1.2",
-  "build": 202612150117,
-  "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.2-b202612150117/NEMS.exe",
-  "sha256": "b4c8ff615677dbbda84de72c0d167f8e085c0e6b884cd26a251361913f485e17",
-  "notes": "final",
   "users": {
     "abdalkarim": {
       "version": "1.4",
@@ -37,5 +32,13 @@
         "Deleted files by NEMS go to Desktop\\SITE_deleted so you can retrieve any deleted log by accident"
       ]
     }
-  }
+  },
+  "version": "1.4",
+  "build": 202612161926,
+  "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.4-b202612161926/NEMS.exe",
+  "sha256": "8112b78a3fec147ddbbcf802f4ffdc48f15f903befea012d1d5d4b65df25ab9e",
+  "notes": [
+    "Added Mob Map under Zip MOB, It gives Sectors Coverage map and RSRP, no need to wait.",
+    "Deleted files go to Desktop\\SITE_deleted so you can retrieve logs deleted by accident."
+  ]
 }
