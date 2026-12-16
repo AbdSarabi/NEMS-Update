@@ -26,6 +26,16 @@
         "Added Mob Map under Zip MOB",
         "Deleted files go to Desktop\\SITE_deleted"
       ]
+    },
+    "rjoub": {
+      "version": "1.4",
+      "build": 202612161904,
+      "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.4-b202612161904/NEMS.exe",
+      "sha256": "666acaf9cfdfb13e2dc5f13b4c833a4081c472aca40c3964033295a1c1959a93",
+      "notes": [
+        "Added Mob Map button under Zip MOB , no need to wait for Mob, RSRP Map, done in seconds",
+        "Deleted files by NEMS go to Desktop\\SITE_deleted so you can retrieve any deleted log by accident"
+      ]
     }
   }
 }
