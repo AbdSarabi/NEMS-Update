@@ -16,6 +16,16 @@
         "Added Mob Map under Zip MOB, it shows mob map sectors and RSRP, no need to wait",
         "Deleted files go to Desktop\\SITE_deleted so you can retriece any logs u deleted"
       ]
+    },
+    "anas": {
+      "version": "1.4",
+      "build": 202612161432,
+      "url": "https://github.com/AbdSarabi/NEMS-Update/releases/download/v1.4-b202612161432/NEMS.exe",
+      "sha256": "84208ec35c82d63fa1dbdf92d8d02cfb9262ee3b958d83ec228f4d5a552c6c3e",
+      "notes": [
+        "Added Mob Map under Zip MOB",
+        "Deleted files go to Desktop\\SITE_deleted"
+      ]
     }
   }
 }
